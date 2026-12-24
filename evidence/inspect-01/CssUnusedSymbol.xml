@@ -1,0 +1,290 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>109</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector active is never used</description>
+  <highlighted_element>.active</highlighted_element>
+  <language>CSS</language>
+  <offset>10</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>139</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector chip is never used</description>
+  <highlighted_element>.chip</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>149</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector chip is never used</description>
+  <highlighted_element>.chip</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>149</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector used is never used</description>
+  <highlighted_element>.used</highlighted_element>
+  <language>CSS</language>
+  <offset>5</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>200</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector side-blue is never used</description>
+  <highlighted_element>.side-blue</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>204</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector side-red is never used</description>
+  <highlighted_element>.side-red</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>270</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector role-top is never used</description>
+  <highlighted_element>.role-top</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>275</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector role-jungle is never used</description>
+  <highlighted_element>.role-jungle</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>280</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector role-mid is never used</description>
+  <highlighted_element>.role-mid</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>285</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector role-adc is never used</description>
+  <highlighted_element>.role-adc</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>290</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector role-support is never used</description>
+  <highlighted_element>.role-support</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>25</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector hero is never used</description>
+  <highlighted_element>.hero</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>53</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector panel is never used</description>
+  <highlighted_element>.panel</highlighted_element>
+  <language>CSS</language>
+  <offset>7</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>61</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector controls is never used</description>
+  <highlighted_element>.controls</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>92</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector toggle is never used</description>
+  <highlighted_element>.toggle</highlighted_element>
+  <language>CSS</language>
+  <offset>21</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>92</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector fmt is never used</description>
+  <highlighted_element>.fmt</highlighted_element>
+  <language>CSS</language>
+  <offset>36</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>102</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector fmt is never used</description>
+  <highlighted_element>.fmt</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>102</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector active is never used</description>
+  <highlighted_element>.active</highlighted_element>
+  <language>CSS</language>
+  <offset>10</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>107</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector plan-btn is never used</description>
+  <highlighted_element>#plan-btn</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>118</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector plan-btn is never used</description>
+  <highlighted_element>#plan-btn</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>132</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector chip is never used</description>
+  <highlighted_element>.chip</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>142</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector chip is never used</description>
+  <highlighted_element>.chip</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>154</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector headline is never used</description>
+  <highlighted_element>#headline</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/style.css</file>
+  <line>197</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector side-red is never used</description>
+  <highlighted_element>.side-red</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>9</length>
+</problem></problems>

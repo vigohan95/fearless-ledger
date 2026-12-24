@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/MODEL.md</file>
+  <line>63</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/MODEL.md" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>Would you like to insert '©'?</description>
+  <highlighted_element>(c)</highlighted_element>
+  <language>Markdown</language>
+  <offset>5</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/MODEL.md</file>
+  <line>63</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/MODEL.md" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>Would you like to insert '©'?</description>
+  <highlighted_element>(c)</highlighted_element>
+  <language>Markdown</language>
+  <offset>16</offset>
+  <length>3</length>
+</problem>
+</problems>

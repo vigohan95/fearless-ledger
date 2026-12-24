@@ -1,0 +1,26 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/app.js</file>
+  <line>68</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/app.js" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused parameter cls</description>
+  <highlighted_element>cls</highlighted_element>
+  <language>JavaScript</language>
+  <offset>22</offset>
+  <length>3</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>29783</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="JSUnusedLocalSymbols" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbol</problem_class>
+  <description>Unused parameter cls</description>
+  <highlighted_element>cls</highlighted_element>
+  <language>JavaScript</language>
+  <offset>22</offset>
+  <length>3</length>
+</problem>
+</problems>

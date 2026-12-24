@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# Junie run artifacts that must never ship: raw terminal captures can
+# contain proxy credentials; auth URLs/codes are one-time material.
+evidence/*/raw-session.bin
+evidence/*/screen-*.txt
+evidence/*/status.txt
+evidence/*/auth-url.txt
+evidence/*/code.txt
+.idea/workspace.xml
+.idea/tasks.xml

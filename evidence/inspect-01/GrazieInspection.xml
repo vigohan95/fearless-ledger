@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/MODEL.md</file>
+  <line>43</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/MODEL.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>The adjective 'late' uses the short comparative form.</description>
+  <highlighted_element>more late</highlighted_element>
+  <language>Markdown</language>
+  <offset>11</offset>
+  <length>9</length>
+</problem>
+</problems>

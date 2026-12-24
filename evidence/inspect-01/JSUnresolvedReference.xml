@@ -1,0 +1,70 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/engine/engine.js</file>
+  <line>580</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/engine/engine.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/engine/engine.js</file>
+  <line>580</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/engine/engine.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/engine/engine.js</file>
+  <line>581</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/engine/engine.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>2</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>29707</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>29707</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>29708</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>2</offset>
+  <length>6</length>
+</problem>
+</problems>

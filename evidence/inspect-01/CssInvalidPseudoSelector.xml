@@ -1,0 +1,26 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/app.js</file>
+  <line>81</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/app.js" />
+  <problem_class id="CssInvalidPseudoSelector" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Invalid pseudo-selector</problem_class>
+  <description>Unknown pseudo selector 'wp'</description>
+  <highlighted_element>wp</highlighted_element>
+  <language>CSS</language>
+  <offset>62</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/web/index.html</file>
+  <line>29796</line>
+  <module>fearless-ledger</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/index.html" />
+  <problem_class id="CssInvalidPseudoSelector" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Invalid pseudo-selector</problem_class>
+  <description>Unknown pseudo selector 'wp'</description>
+  <highlighted_element>wp</highlighted_element>
+  <language>CSS</language>
+  <offset>62</offset>
+  <length>1</length>
+</problem>
+</problems>
